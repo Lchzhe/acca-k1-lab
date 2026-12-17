@@ -44,7 +44,7 @@
   .mono { font-family: "Consolas", "Cascadia Mono", ui-monospace, monospace; font-variant-numeric: tabular-nums; }
   header {
     background: linear-gradient(135deg, var(--navy) 0%, #122644 100%);
-    color: #fff; padding: 14px 24px; position: sticky; top: 0; z-index: 50;
+    color: #fff; padding: 14px 24px; position: relative; z-index: 50;
     box-shadow: 0 3px 14px rgba(15,23,42,0.18);
   }
   .hdr-inner {
@@ -61,7 +61,8 @@
   .stat-pill b { color: #fff; }
   nav.tabs {
     background: #fff; border-bottom: 1px solid var(--border);
-    position: sticky; top: 68px; z-index: 40;
+    position: sticky; top: 0; z-index: 45;
+    box-shadow: 0 2px 8px rgba(15, 23, 42, 0.06);
   }
   .tabs-inner {
     max-width: 1400px; margin: 0 auto; padding: 0 16px;
@@ -128,7 +129,7 @@
 
   /* Journal entry builder rows */
   .je-row {
-    display: grid; grid-template-columns: 66px 1fr 105px 30px; gap: 6px;
+    display: grid; grid-template-columns: 92px 1fr 110px 36px; gap: 6px;
     margin-bottom: 6px; align-items: center;
   }
   select, input[type="number"], input[type="text"] {
@@ -314,7 +315,7 @@
     .mock-intro-grid { grid-template-columns: 1fr; }
     .slider-metrics { grid-template-columns: 1fr; }
     .preset-grid { grid-template-columns: 1fr; }
-    .je-row { grid-template-columns: 76px 1fr 100px 36px; }
+    .je-row { grid-template-columns: 88px 1fr 96px 36px; }
   }
   @media (pointer: coarse), (max-width: 1100px) {
     select, input[type="number"], input[type="text"] {
@@ -1338,7 +1339,7 @@ function renderMtqWorkspace() {
   }).join("");
   ws.innerHTML = `<div style="margin-bottom:12px;"><span class="badge badge-navy">${c.badge}</span><h2 style="margin:6px 0 4px;">${c.title}</h2><p class="sub-note" style="margin:0;">${c.subtitle}</p></div>
     <div class="mtq-grid">
-      <div class="card" style="position:sticky;top:126px;"><h2>题干与调整事项（${c.unit}）</h2><ul class="scenario-list">${c.scenario.map(s=>`<li>${mdBold(s)}</li>`).join("")}</ul><div class="feedback-box" style="background:#EFF6FF;border:1px solid #BFDBFE;color:#1E3A8A;margin-top:10px;font-size:12px;">${c.tb_note}</div></div>
+      <div class="card" style="position:sticky;top:60px;"><h2>题干与调整事项（${c.unit}）</h2><ul class="scenario-list">${c.scenario.map(s=>`<li>${mdBold(s)}</li>`).join("")}</ul><div class="feedback-box" style="background:#EFF6FF;border:1px solid #BFDBFE;color:#1E3A8A;margin-top:10px;font-size:12px;">${c.tb_note}</div></div>
       <div><div id="mtq-balance-banner" class="bal-strip bal-ok">等待填写...</div>${sectionsHtml}
       <div style="display:flex;gap:8px;flex-wrap:wrap;margin-top:10px;"><button class="btn btn-primary" id="mtq-grade-btn">✅ 逐格判分并检验配平</button><button class="btn" id="mtq-hint-btn">💡 显示/隐藏提示</button><button class="btn btn-ok" id="mtq-fill-btn">填入标准答案</button><button class="btn btn-danger" id="mtq-clear-btn">清空重练</button></div><div id="mtq-summary"></div></div>
     </div>`;
