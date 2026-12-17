@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <rect width="512" height="512" fill="#1B365D"/>
+  <rect x="28" y="28" width="456" height="456" rx="76" fill="#152C4E" stroke="#3B6AA0" stroke-width="6"/>
+  <!-- Gold T-Account Symbol -->
+  <rect x="92" y="96" width="328" height="22" rx="11" fill="#F59E0B"/>
+  <rect x="245" y="106" width="22" height="114" rx="11" fill="#F59E0B"/>
+  <text x="162" y="198" font-family="Arial, Helvetica, sans-serif" font-size="56" font-weight="800" fill="#93C5FD" text-anchor="middle">Dr</text>
+  <text x="350" y="198" font-family="Arial, Helvetica, sans-serif" font-size="56" font-weight="800" fill="#6EE7B7" text-anchor="middle">Cr</text>
+  <!-- Title -->
+  <text x="256" y="328" font-family="Arial, Helvetica, sans-serif" font-size="96" font-weight="900" fill="#FFFFFF" text-anchor="middle" letter-spacing="4">ACCA</text>
+  <rect x="112" y="362" width="288" height="64" rx="32" fill="#244778" stroke="#F59E0B" stroke-width="4"/>
+  <text x="256" y="407" font-family="Arial, Helvetica, sans-serif" font-size="38" font-weight="800" fill="#FDE047" text-anchor="middle" letter-spacing="2">K1 · FA LAB</text>
+</svg>
